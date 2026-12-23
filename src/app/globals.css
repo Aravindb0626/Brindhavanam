@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  /* Centralized Brand Design Tokens — Editorial Warm Limestone & Forest */
+  --color-brand-primary: #1b4332;
+  --color-brand-primary-dark: #143225;
+  --color-brand-primary-light: #2b5a45;
+  --color-brand-secondary: #ebe6dc;
+  --color-brand-secondary-dark: #ddd5c6;
+  --color-brand-accent: #b68d40;
+  --color-brand-accent-light: #d1ad66;
+  --color-brand-text: #1b1e19;
+  --color-brand-text-muted: #585d55;
+  --color-brand-background: #f4f1ea;
+  --color-brand-surface: #ffffff;
+  --color-brand-border: #dcd4c6;
+}
+
+@theme inline {
+  --color-forest: var(--color-brand-primary);
+  --color-forest-dark: var(--color-brand-primary-dark);
+  --color-forest-light: var(--color-brand-primary-light);
+  --color-ivory: var(--color-brand-secondary);
+  --color-ivory-dark: var(--color-brand-secondary-dark);
+  --color-gold: var(--color-brand-accent);
+  --color-gold-light: var(--color-brand-accent-light);
+  --color-charcoal: var(--color-brand-text);
+  --color-charcoal-muted: var(--color-brand-text-muted);
+  --color-offwhite: var(--color-brand-background);
+  --color-surface: var(--color-brand-surface);
+  --color-sand-border: var(--color-brand-border);
+
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--color-brand-background);
+  color: var(--color-brand-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessible visible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--color-brand-accent);
+  outline-offset: 2px;
+}
+
+/* Editorial typography defaults across the entire site */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+.editorial-eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.editorial-rule {
+  height: 1px;
+  width: 2.5rem;
+  background-color: rgba(27, 67, 50, 0.65);
+}

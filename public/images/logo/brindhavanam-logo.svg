@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="Brindhavanam Hostel logo">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#1B4332"/>
+  <path d="M12 24L22 14L32 24" stroke="#F4EFE6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 22.5V33H29V22.5" stroke="#F4EFE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 33V26.5" stroke="#B68D40" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="22" cy="21.5" r="2" fill="#B68D40"/>
+  <text x="52" y="25" fill="#1B4332" font-family="Georgia, serif" font-size="19" font-weight="600" letter-spacing="0.02em">Brindhavanam</text>
+  <text x="53" y="39" fill="#B68D40" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.22em">HOSTEL · CHENNAI</text>
+</svg>
